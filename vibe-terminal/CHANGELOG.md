@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3
+
+- The tmux status bar now shows a token counter (`tok 12.4k`) next to the clock: total tokens (input + output + reasoning) of the most recent Vibe session, summed from its session journal. The API only reports usage when a turn finishes, so the counter ticks up after each completed turn, not live while the model is thinking
+
 ## 0.1.2
 
 - Documentation is now in English
